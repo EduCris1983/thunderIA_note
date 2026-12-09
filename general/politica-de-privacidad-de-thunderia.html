@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Política de privacidad de ThunderIA</title>
+<style>
+/* Plantilla propia de los documentos de ThunderIA (Fase 3e, RF-109). Sobria, con el violeta del
+   estilo Vivo como acento. La misma hoja sirve para el HTML, el PDF y las vistas previas. */
+:root {
+  --ink: #1e1b4b;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --accent: #6d28d9;
+  --accent-soft: #ede9fe;
+  --accent-faint: #f7f5ff;
+  --line: #e5e7eb;
+  --info-bg: #eff6ff;
+  --info: #1d4ed8;
+  --warning-bg: #fffbeb;
+  --warning: #b45309;
+  --success-bg: #ecfdf5;
+  --success: #047857;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #f4f3f8;
+  color: var(--text);
+  font-family: "Plus Jakarta Sans", "Segoe UI", Roboto, "Liberation Sans", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.page {
+  max-width: 820px;
+  margin: 24px auto;
+  padding: 48px 56px 40px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgb(30 27 75 / 0.08), 0 8px 24px rgb(30 27 75 / 0.06);
+}
+.brand {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.brand b { color: var(--accent); }
+h1 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.subtitle { margin: 8px 0 0; color: var(--muted); font-size: 17px; }
+.rule { width: 64px; height: 4px; margin: 20px 0 24px; border-radius: 2px; background: var(--accent); }
+.summary {
+  margin: 0 0 28px;
+  padding: 16px 20px;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--accent-faint);
+}
+.summary p { margin: 0; }
+.summary .label {
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+h2 {
+  margin: 32px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+p { margin: 0 0 12px; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; }
+li { margin: 4px 0; padding-left: 2px; }
+ul li::marker { color: var(--accent); }
+ol li::marker { color: var(--accent); font-weight: 700; }
+strong { color: var(--ink); font-weight: 700; }
+code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #f3f4f6;
+  font-family: "Liberation Mono", Consolas, monospace;
+  font-size: 0.9em;
+}
+sup.cite { margin-left: 1px; color: var(--accent); font-size: 0.7em; font-weight: 700; }
+.callout { margin: 0 0 16px; padding: 14px 18px; border-left: 4px solid; border-radius: 0 12px 12px 0; }
+.callout p { margin: 0; }
+.callout .title { margin-bottom: 2px; font-weight: 700; }
+.callout.info { border-color: var(--info); background: var(--info-bg); }
+.callout.info .title { color: var(--info); }
+.callout.warning { border-color: var(--warning); background: var(--warning-bg); }
+.callout.warning .title { color: var(--warning); }
+.callout.success { border-color: var(--success); background: var(--success-bg); }
+.callout.success .title { color: var(--success); }
+figure { margin: 8px 0 20px; }
+figure .drawing { overflow-x: auto; text-align: center; }
+figure svg { max-width: 100%; height: auto; }
+figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; text-align: center; }
+.table-title { margin: 4px 0 8px; color: var(--ink); font-size: 14px; font-weight: 700; }
+.table-wrap { overflow-x: auto; margin: 0 0 18px; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th {
+  padding: 9px 12px;
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+td { padding: 8px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+tbody tr:nth-child(even) td { background: #fbfaff; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tfoot td { border-top: 2px solid var(--ink); background: #fff; color: var(--ink); font-weight: 700; }
+.more { margin: -10px 0 18px; color: var(--muted); font-size: 12.5px; }
+.sources { margin-top: 36px; color: var(--muted); font-size: 13px; }
+.sources h2 { font-size: 15px; }
+.sources ol { padding-left: 24px; }
+.footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .page { margin: 0; padding: 28px 20px; border-radius: 0; box-shadow: none; }
+  h1 { font-size: 25px; }
+  /* En el teléfono la tabla se desliza de lado: las fechas y los montos no se cortan */
+  table { font-size: 13px; }
+  th, td { min-width: 6.5rem; }
+}
+/* Impresión (PDF A4): sin marco de pantalla, tamaños en puntos */
+@media print {
+  @page { size: A4; }
+  body { background: #fff; font-size: 10.5pt; }
+  .page { max-width: none; margin: 0; padding: 0; border-radius: 0; box-shadow: none; }
+  h1 { font-size: 22pt; }
+  h2 { font-size: 14pt; break-after: avoid; }
+  .subtitle { font-size: 12pt; }
+  table { font-size: 9.5pt; }
+  thead { display: table-header-group; }
+  tr, figure, .callout, .summary { break-inside: avoid; }
+  .table-wrap { overflow: visible; }
+}
+
+main{max-width:46rem;margin:0 auto;padding:2rem 1.25rem 4rem}img{max-width:100%;height:auto;border-radius:10px}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.35rem .6rem}.meta{color:#57527A;font-size:.9rem}footer{margin-top:3rem;color:#57527A;font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Política de privacidad de ThunderIA</h1>
+<p class="meta">09-12-2026</p>
+<p>Última actualización: 9 de diciembre de 2026.</p>
+<p>ThunderIA es una aplicación personal y privada: un «segundo cerebro» que usa una sola persona, Cristián Eduardo Carcamo Arcos, para guardar sus notas, tareas y mensajes. No es un servicio abierto al público ni se ofrece a clientes.</p>
+<h2>Responsable</h2>
+<p>Cristián Eduardo Carcamo Arcos, titular de la app ThunderIA en Meta. Contacto: cristian.carcamo@neutrinocyc.cl.</p>
+<h2>Qué datos trata el bot de WhatsApp</h2>
+<p>El bot solo atiende los números de teléfono que el titular autoriza. De esos números trata:</p>
+<ul>
+<li>el número de teléfono y el nombre de perfil de WhatsApp;</li>
+<li>los mensajes de texto, audios, fotos, documentos y videos que se le envían;</li>
+<li>la fecha y hora de cada mensaje.</li>
+</ul>
+<p>Los mensajes de números no autorizados no se guardan ni se procesan: solo se registra que llegaron.</p>
+<h2>Para qué se usan</h2>
+<ul>
+<li>Guardar lo recibido en las notas personales del titular.</li>
+<li>Transcribir y resumir los audios.</li>
+<li>Responder por el mismo chat y proponer tareas, que se crean solo si el titular las confirma.</li>
+</ul>
+<p>ThunderIA nunca escribe primero: solo responde dentro de las 24 horas siguientes a un mensaje recibido. Los datos no se usan para publicidad y no se venden ni se ceden a terceros.</p>
+<h2>Con quién se comparten</h2>
+<ul>
+<li><strong>Meta (WhatsApp Business Platform):</strong> transporta los mensajes entre WhatsApp y ThunderIA, según sus propias condiciones.</li>
+<li><strong>Servicios de inteligencia artificial (hoy, la API de OpenAI):</strong> reciben el texto o el audio necesarios para transcribir, resumir y responder. Lo que el titular marca como excluido de la IA no se envía.</li>
+</ul>
+<p>Nadie más tiene acceso.</p>
+<h2>Dónde se guardan y por cuánto tiempo</h2>
+<p>En un servidor privado del titular, con acceso protegido por contraseña y un segundo factor, y con las credenciales cifradas. Los datos se conservan mientras el titular los mantenga en sus notas, y puede borrarlos cuando quiera.</p>
+<h2>Eliminación de datos</h2>
+<p>Para pedir que se borren los mensajes de tu número, escribe a cristian.carcamo@neutrinocyc.cl indicando el número. Se eliminan de ThunderIA en un plazo máximo de 30 días y se confirma por el mismo medio.</p>
+<h2>Cambios</h2>
+<p>Si esta política cambia, se actualiza en esta misma página con su nueva fecha.</p>
+
+<footer>Publicado desde ThunderIA</footer>
+</main>
+</body>
+</html>
